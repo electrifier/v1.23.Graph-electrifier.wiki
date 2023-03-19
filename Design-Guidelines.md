@@ -1,4 +1,4 @@
-# Design Guide Lines
+# Design Guidelines
 
 ## Ressources
 
